@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1763151167985,
+    "client_id": "1763151167956",
+    "product_id": "2",
+    "quantity": 1,
+    "title": null,
+    "price": null,
+    "image": null,
+    "created_at": "2025-11-14T20:12:47.985Z"
+  },
+  {
+    "id": 1763151283971,
+    "client_id": "1763151167956",
+    "product_id": "2",
+    "quantity": 1,
+    "title": null,
+    "price": null,
+    "image": null,
+    "created_at": "2025-11-14T20:14:43.971Z"
+  },
+  {
+    "id": 1763690937713,
+    "client_id": "1763085237844",
+    "product_id": "1",
+    "quantity": 1,
+    "title": "Smartphone Galaxy X",
+    "price": 599.99,
+    "image": "https://via.placeholder.com/100?text=Smartphone%20Galaxy%20X",
+    "created_at": "2025-11-21T02:08:57.713Z"
+  },
+  {
+    "id": 1763691765019,
+    "client_id": "1763085237844",
+    "product_id": "1",
+    "quantity": 1,
+    "title": "Smartphone Galaxy X",
+    "price": 599.99,
+    "image": "https://via.placeholder.com/100?text=Smartphone%20Galaxy%20X",
+    "created_at": "2025-11-21T02:22:45.019Z"
+  },
+  {
+    "id": 1763691771886,
+    "client_id": "1763085237844",
+    "product_id": "2",
+    "quantity": 1,
+    "title": "Zapatillas Running Pro",
+    "price": 89.99,
+    "image": "https://via.placeholder.com/100?text=Zapatillas%20Running%20Pro",
+    "created_at": "2025-11-21T02:22:51.886Z"
+  }
+]
